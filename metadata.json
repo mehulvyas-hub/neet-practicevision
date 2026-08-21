@@ -1,0 +1,8 @@
+{
+  "name": "NEET Practice Test Platform",
+  "description": "NEET 180-Question practice test platform with teacher unique code access, 1-time test enforcement, automatic result reporting, and digital HH:MM:SS clock timer.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
